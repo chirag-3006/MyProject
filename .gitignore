@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Text files
+*.txt
+
+# Specific Python files
+p41.py
+p42.py
+p43.py
+
+# VS Code settings
+.vscode/
